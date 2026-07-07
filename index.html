@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Business Card Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="form">
+        <h2>Business Card Generator</h2>
+
+        <input type="text" id="name" placeholder="Enter Name">
+        <input type="text" id="designation" placeholder="Designation">
+        <input type="text" id="company" placeholder="Company Name">
+        <input type="text" id="phone" placeholder="Phone Number">
+        <input type="email" id="email" placeholder="Email Address">
+        <input type="text" id="website" placeholder="Website">
+
+        <button onclick="generateCard()">Generate Card</button>
+    </div>
+
+    <div class="card">
+        <h1 id="cardName">Your Name</h1>
+        <h3 id="cardDesignation">Designation</h3>
+
+        <div class="info">
+            <p><strong>Company:</strong> <span id="cardCompany">Company Name</span></p>
+            <p><strong>Phone:</strong> <span id="cardPhone">9876543210</span></p>
+            <p><strong>Email:</strong> <span id="cardEmail">example@email.com</span></p>
+            <p><strong>Website:</strong> <span id="cardWebsite">www.website.com</span></p>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
